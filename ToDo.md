@@ -18,3 +18,8 @@ Analyzerは何をどう分析するのかが漠然としすぎている
 
 * **ランダム抽出部分に.sample()を使おう**  
 そのまま  
+
+### Recommenderクラスについて
+* **メソッドの再命名？**
+get_article(tag)は何もgetしてない．  
+articles_with_tag(tag)とかか？
